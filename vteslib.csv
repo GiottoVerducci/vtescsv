@@ -1,6 +1,6 @@
 "Id","Name","Aka","Type","Clan","Path","Discipline","Pool Cost","Blood Cost","Conviction Cost","Burn Option","Card Text","Flavor Text","Set","Banned","Artist","Capacity"
 "100001",".44 Magnum","","Equipment","","","","2","","","","Weapon: gun.
-Strike: 2R damage, with 1 optional maneuver each combat.","","Jyhad:C, VTES:C, Sabbat:C, SW:PB, CE:PTo3, LoB:PO3, FB:PTr2, V5:PTr1","","Né Né Thomas; Greg Simanson",""
+Strike: 2R damage, with 1 optional maneuver each combat.","","Jyhad:C, VTES:C, Sabbat:C, SW:PB, CE:PTo3, LoB:PO3, FB:PTr2, V5:PTr1, Promo-20250711","","Né Né Thomas; Greg Simanson",""
 "100002","419 Operation","","Action","Osebo","","","","","","","+1 stealth action.
 Put this card in play. During your unlock phase, you may move 1 pool from your prey's pool to this card or move the pool on this card to your pool. Your prey can burn the Edge to move the counters on this card to his or her pool and burn this card.","","EK:C","","Avery Butterworth",""
 "102217","47th Street Royals","","Ally","Brujah","","","","","","","Unique mortal with 2 life. 1 strength, 0 bleed.
@@ -145,7 +145,7 @@ Successful referendum means each ready Anarch gains 1 blood and each Methuselah 
 {}This vampire becomes {Anarch}. If he or she had a city title, put this card on him or her as a title card to represent the title of baron of the same city. Minions without titles cannot block this action.{}","","KMW:R","","David Day",""
 "100058","Anarch Troublemaker","","Master","","","","","","","","Unique.
 Put this card in play. During your unlock phase, you can give your prey control of the Anarch Troublemaker and either lock up to two vampires they control or burn an equipment on one of their minions.","I am the accuser and avenger of blood...
-William Blake, ""The Ghost of Abel""","Jyhad:R, VTES:R, CE:R, Anarchs:PAB, KoT:R, V5:PV1, V5C:PSal1, SV5:PCathari1","","Bryon Wackwitz; Peter Bergting",""
+William Blake, ""The Ghost of Abel""","Jyhad:R, VTES:R, CE:R, Anarchs:PAB, KoT:R, V5:PV1, V5C:PSal1, Promo-20241019, Promo-20250210, Promo-20250526, Promo-20250628, SV5:PCathari1","","Bryon Wackwitz; Peter Bergting",""
 "100059","Anarchist Uprising","","Political Action","","","","","","","","Successful referendum means each Methuselah burns 1 pool for each minion they control.","We are all brothers of oppression, and today, brothers of oppression are identified with each other all over the world.
 Malcolm X","Sabbat:C, SW:C/PV, Anarchs:PAB3, Third:C, SP:PoS1, 25th:1, NB:PM1","","Scott Fischer",""
 "100060","Anathema","","Political Action","","","","","","","","Requires a prince or justicar.
@@ -323,7 +323,7 @@ Choose a vampire with capacity less than 8. Successful referendum means that vam
 "100119","Awe","","Action Modifier","","","Presence","","X","","","Only usable during the polling step of a political action.
 [pre] This vampire gets +X+1 votes.
 [PRE] This vampire gets +2X+1 votes.","We admire people to the extent that we cannot explain what they do, and the word ""admire"" then means ""marvel at"".
-B.F. Skinner, ""Beyond Freedom and Dignity""","Sabbat:R, SW:R, CE:PTo, LoB:PG, Third:R, 30th:2","","Gary Leach",""
+B.F. Skinner, ""Beyond Freedom and Dignity""","Sabbat:R, SW:R, CE:PTo, LoB:PG, Third:R, Promo-20231217, 30th:2","","Gary Leach",""
 "100120","Aye","","Master","","","","","","","","Master: trifle.
 Put this card on a Laibon. This Laibon may lock this card to cancel a Frenzy card played on him or her as it is played. This Laibon may burn a blood and lock three of his or her Aye to be able to play reaction cards and attempt to block as if unlocked for the current action. If this Laibon burns a minion, equipment, or location in play, he or she burns one Aye. Burn this card if this Laibon has more Orun and Aye than his or her capacity.","","LoB:C, EK:C½","","Brad Williams",""
 "100121","Baal's Bloody Talons","","Combat","","","Quietus","","1","","","Only usable before resolution of a melee weapon's strike.
@@ -370,7 +370,7 @@ You can lock this location if a minion you control successfully blocks; during t
 [mal] (D) Put this card on a vampire and unlock this acting vampire. This vampire is sterile and his or her capacity decreases by 2 (to a minimum of 1.) [mal] is not a Discipline.
 [MAL] (D) Burn a vampire whose capacity is 1.","","HttB:R","","Veronica Jones","-2"
 "100135","Barrens, The","","Master","","","","","","","","Unique location.
-You can lock this card to discard a card (draw up afterward).","","Jyhad:C, VTES:C, Sabbat:C, SW:PB/PL, CE:PV, LoB:PA/PI, HttB:PGar, FB:PM1, V5:PM1, NB:PM1, V5C:PTz1","","Heather Hudson; Dave Seeley; Ron Spencer",""
+You can lock this card to discard a card (draw up afterward).","","Jyhad:C, VTES:C, Sabbat:C, SW:PB/PL, CE:PV, LoB:PA/PI, HttB:PGar, FB:PM1, V5:PM1, NB:PM1, V5C:PTz1, Promo-20250210","","Heather Hudson; Dave Seeley; Ron Spencer",""
 "100136","Base Hunting Ground","","Master","Osebo","","","2","","","","Master: unique location. Hunting ground.
 During your unlock phase, you may move 1 blood from the blood bank to a ready vampire you control. A vampire can gain blood from only one hunting ground card each turn.","","LoB:PO","","Brian LeBlanc",""
 "100137","Baseball Bat","","Equipment","","","","1","","","","Melee weapon. Do not replace until after this action.
@@ -524,7 +524,7 @@ The Rubáiyát of Omar Khayyám","AH:R2, FN:PA, POD:DTC","","Ron Spencer",""
 "100193","Blood Awakening","","Action Modifier/Reaction","","","Quietus","","1","","","[qui] [REACTION] +1 intercept.
 [QUI] [ACTION MODIFIER] Only usable if a younger vampire attempts to block this vampire. That attempt fails and the blocking vampire cannot attempt to block this action again.","","LotN:C/PA3, POD:DTC","","Peter Bergting",""
 "100194","Blood Bond","","Action","","","","","2","","","+1 stealth action.
-(D) Put this card on any vampire. The vampire with this card cannot block this acting vampire.","","Jyhad:U, VTES:U, Tenth:B","","Harold Arthur McNeill",""
+(D) Put this card on any vampire. The vampire with this card cannot block this acting vampire.","","Jyhad:U, VTES:U, Tenth:B, Promo-20260901","","Harold Arthur McNeill",""
 "100195","Blood Brother Ambush","","Action Modifier","Brujah antitribu","","","","2","","","Only usable if this vampire is blocked, before block resolution.
 Instead of resolving the block, put this card in play (the action is still blocked); it becomes an ally with 3 life and 2 strength who can strike: 2R damage; this ally and the blocking minion enter combat. This ally can play cards requiring basic Potence [pot] as a 3-capacity vampire. If this combat is canceled or at the end of this combat, burn this card.","","Sabbat:R, SW:R/PB, POD:DTC","","Ted Naifeh",""
 "100196","Blood Buff","","Master","Blood Brother","","","","","","","Trifle.
@@ -535,7 +535,7 @@ Put this card on a ready Blood Brother you control. This Blood Brother gets +1 l
 Edgar Allan Poe, ""The Pit and the Pendulum""","FN:C2, POD:DTC","","Brian LeBlanc",""
 "100198","Blood Cult Awareness Network","","Event","","","","","","","","Inquisition.
 Requires a ready imbued in play. Whenever there are any ready imbued in play, any action to put a vampire or ghoul in play or to add counters to an uncontrolled vampire gets -1 stealth and costs an additional blood or life.","","NoR:R","","Mark Poole",""
-"100199","Blood Doll","","Master","","","","","","","","Put this card on a vampire you control. During their master phase, this vampire's controller can move 1 blood from this vampire to their pool or from their pool to this vampire.","","Jyhad:C, VTES:C, Sabbat:C, SW:PB/PL/PT/PV, FN:PA/PG/PR/PS, CE:PB/PM/PN2/PTo2/PTr2/PV, Anarchs:PAG3/PG2, BH:PM2/PN2/PTr2, KMW:PB3/PG3/PAn2, LoB:PA3/PI2/PO2, Third:PB2/PM2/PTr2/PTz2/SKB2/SKM2/SKTr2/SKTz2, FB:PM3/PN3/PTo3/PTr2/PV3, V5:PM4/PV3, V5A:PB4/PG4/PMin4, NB:PM2/PN3/PTr2/PV2, NB2:PG3, V5C:PR3/PSal2/PTz3, NB3:PL2/PT2, SV5:PCathari3/PDeath3","","Anson Maddocks; Lawrence Snelly",""
+"100199","Blood Doll","","Master","","","","","","","","Put this card on a vampire you control. During their master phase, this vampire's controller can move 1 blood from this vampire to their pool or from their pool to this vampire.","","Jyhad:C, VTES:C, Sabbat:C, SW:PB/PL/PT/PV, FN:PA/PG/PR/PS, CE:PB/PM/PN2/PTo2/PTr2/PV, Anarchs:PAG3/PG2, BH:PM2/PN2/PTr2, KMW:PB3/PG3/PAn2, LoB:PA3/PI2/PO2, Third:PB2/PM2/PTr2/PTz2/SKB2/SKM2/SKTr2/SKTz2, FB:PM3/PN3/PTo3/PTr2/PV3, V5:PM4/PV3, V5A:PB4/PG4/PMin4, NB:PM2/PN3/PTr2/PV2, NB2:PG3, V5C:PR3/PSal2/PTz3, Promo-20240530, NB3:PL2/PT2, SV5:PCathari3/PDeath3","","Anson Maddocks; Lawrence Snelly",""
 "100200","Blood Feast","","Action","","","","","1","","","+1 stealth action. Requires a ready archbishop, priscus, cardinal or regent.
 Each ready Sabbat vampire you control gains 1 blood from the blood bank.","Fear and suffering
 Have fled to the heavens
@@ -650,7 +650,7 @@ The mind-forged manacles I hear.
 William Blake, ""London""","Jyhad:C, VTES:C, Sabbat:C, SW:PL/PV3, CE:C/PV2, BH:PTr4, Third:PTr4/SKTr4, HttB:PKia6, FB:PTr4/PV4, V5:PM4/PTr6, NB:PTr2, V5C:PSal4","","Douglas Shuler; Harold Arthur McNeill; Gary Chatterton; Ginés Quiñonero",""
 "102293","Bone Shambler","","Ally","Hecata","","Oblivion","","1","","","Zombie with 1 life. 1 strength, 1 bleed.
 [obl] This ally cannot have or use equipment or retainers. During a bleed action, you can lock another copy of this ally you control to give this ally +1 bleed.
-[OBL] As above, and during a bleed action, a Hecata you control can burn 1 blood to give this ally +1 bleed.","","NB3:PH6","","Francisco Tébar",""
+[OBL] As above, and during a bleed action, a Hecata you control can burn 1 blood to give this ally +1 bleed.","","NB3:PH6, Promo-20260713","","Francisco Tébar",""
 "100237","Bone Spur","","Combat","","","Protean","","1","","","[pro] For the remainder of this round, this vampire's hand damage is aggravated.
 [PRO] As above, but for the remainder of this combat.","It may not be decorative, but it's very functional.
 Horatio, Tzimisce","Sabbat:C, Anarchs:C/PG3","","Mike Dringenberg",""
@@ -667,7 +667,7 @@ The opposing minion's controller reveals the top two cards of his or her library
 Put this card on any ready vampire and put X+1 counters on this card. If this vampire is sent to torpor in combat, the opposing minion's controller moves up to 2 counters from this card to his or her pool. If this vampire is burned in combat or by diablerie, the controller of the opposing minion or diablerist takes all of the counters from this card. Burn this card when it has no counters.","6 pool to anyone who destroys Amelia.
 Malkavians, Montreal 2002 Storyline.","CE:U, KoT:U","","Steve Ellis",""
 "100243","Bowl of Convergence","","Equipment","","","","","","","","Unique.
-The bearer with Auspex [aus] gets +1 intercept. The bearer with superior Auspex [AUS] can burn 1 blood during an action to get an additional +1 intercept.","","Tenth:A/B, KoT:R/PT, SP:DoF1, V5:PTr1, V5C:PSal1","","Jeff Holt",""
+The bearer with Auspex [aus] gets +1 intercept. The bearer with superior Auspex [AUS] can burn 1 blood during an action to get an additional +1 intercept.","","Tenth:A/B, KoT:R/PT, SP:DoF1, V5:PTr1, V5C:PSal1, Promo-20250210","","Jeff Holt",""
 "100244","Boxed In","","Combat","","","","","","","","Do not replace until after combat.
 Press.","Nay, he is even more prisoner than the slave of the galley, than the madman in his cell.
 Bram Stoker, ""Dracula""","Jyhad:C, VTES:C, Sabbat:C, SW:PL/PV, CE:C/PN3, Anarchs:PAG, Third:C","","William O'Connor; Matt Cavotta",""
@@ -777,7 +777,7 @@ Put this card with X ritual counters on this Baali, where X is this Baali's capa
 "100283","Camaraderie","","Reaction","","","Sanguinus","","","","","[san] Reduce a bleed against you by 1.
 [SAN] Only usable if you control another ready unlocked Blood Brother of the same circle as this Blood Brother. Reduce a bleed against you by 3.","","LK:4","","Ginés Quiñonero",""
 "102269","Camarilla Conclave","","Master","","","","","","","","Unique. Requires a justicar or Inner Circle member.
-Put this card in play with 4 counters. During a political action performed by a Camarilla vampire you control or its polling step, you can burn 1 counter from this card to give the acting vampire +1 stealth or to give each non-Camarilla vampire -1 vote. If this card has no counters, burn it.","","30th:2","","Ginés Quiñonero",""
+Put this card in play with 4 counters. During a political action performed by a Camarilla vampire you control or its polling step, you can burn 1 counter from this card to give the acting vampire +1 stealth or to give each non-Camarilla vampire -1 vote. If this card has no counters, burn it.","","30th:2, Promo-20250526","","Ginés Quiñonero",""
 "100284","Camarilla Exemplary","","Political Action","","","","","","","","Requires a Camarilla vampire.
 Choose a Camarilla vampire. Successful referendum means that for the remainder of the game, any vampire attempting to block that vampire burns 1 blood.","","Jyhad:C, VTES:C, CE:C/PV2","","Douglas Shuler",""
 "100285","Camarilla Threat","","Political Action","","","","","","","","If this referendum is successful, put this card in play. Each Methuselah must pay an additional pool to use a discard phase action to discard a card. Any vampire may call a referendum to burn this card as a +1 stealth political action.","","Sabbat:R, SW:R, BH:PTo","","Jason Brubaker",""
@@ -821,7 +821,7 @@ Danielle Beach, Toreador","Anarchs:R","","James Stowe",""
 [PRO] As above, but this action is at +1 stealth.","","Sabbat:R","","Stuart Beel",""
 "100301","Carrion Crows","","Combat","","","Animalism","","","","","Only usable before range is determined. A vampire can play only one Carrion Crows each combat.
 [ani] This combat, the opposing minion takes 1R environmental damage each round during normal strike resolution.
-[ANI] As above, but for 2R environmental damage.","","Sabbat:C, SW:C/PT2, CE:PN2, Anarchs:PG2, BH:PN3, LoB:PA2, Third:C, LotN:PR3, KoT:C, SP:DoF5, FB:PN5, V5:PN2, V5A:PG6, NB:PN2, NB3:PR3","","Michael Dixon; Richard Thomas",""
+[ANI] As above, but for 2R environmental damage.","","Sabbat:C, SW:C/PT2, CE:PN2, Anarchs:PG2, BH:PN3, LoB:PA2, Third:C, LotN:PR3, KoT:C, SP:DoF5, FB:PN5, V5:PN2, V5A:PG6, NB:PN2, Promo-20250210, NB3:PR3","","Michael Dixon; Richard Thomas",""
 "100302","Carthage Remembered","","Master","Brujah","","","1","","","","Master.
 Put this card in play. Brujah princes and Brujah justicars get +1 stealth on bleed actions. Any minion may burn this card as a (D) action; Ventrue and Malkavians get -1 stealth on that action.","","AH:R2, CE:R","","Tom Wänerstrand",""
 "100303","Carver's Meat Packing and Storage","","Master","","","","1","","","","Unique location.
@@ -849,7 +849,7 @@ Charles Baudelaire, ""Cats""","Jyhad:C, VTES:C, Sabbat:C, SW:C/PT3, FN:PR4, CE:C
 Because I know it's true.
 Emily Dickinson, ""Untitled""","Jyhad:C, VTES:C, Sabbat:C, CE:PTr2","","Drew Tucker; Sandra Everingham",""
 "100310","Cavalier","","Master","","","","","","","","Archetype.
-Put this card on a vampire you control. Once each turn, this vampire can burn 1 blood to unlock after performing a successful action costing blood. A vampire can have only one archetype.","","HttB:R/A1","","Brian LeBlanc",""
+Put this card on a vampire you control. Once each turn, this vampire can burn 1 blood to unlock after performing a successful action costing blood. A vampire can have only one archetype.","","HttB:R/A1, Promo-20260212","","Brian LeBlanc",""
 "100311","Cave of Apples","","Master","Follower of Set","","","3","","","","Unique location.
 Followers of Set you control can put 1 corruption counter on an ally or younger vampire controlled by your prey as a (D) action. If the action is successful and the number of your corruption counters on the minion equals or exceeds their capacity or cost, you can burn those counters to steal that minion.","","LotN:R, POD:DTC, NB2:PMi1","","Alexander Dunnigan",""
 "100312","Celerity","","Master","","","","","","","","Discipline.
@@ -921,7 +921,7 @@ Put Charnas on a minion (this is a +1 stealth (D) action if the target minion is
 Any vampire casting votes or ballots against this referendum burns 1 blood when the results are tallied.","Decide what you want, decide what you are willing to exchange for it. Establish your priorities and go to work.
 H. L. Hunt","Third:U","","Patrick McEvoy",""
 "102246","Childe of the Revolution","","Action","","","","","1","","","+1 stealth action. Requires a non-sterile baron.
-Put this card in play. It becomes a 1-capacity (non-unique) Anarch vampire of the same clan as the acting vampire and must hunt this turn. You can search your library (shuffle afterward), hand and/or ash heap for a Discipline master card and put it on this new vampire.","","NB2:PB2, V5C:PTz2","","Mark Kelly","1"
+Put this card in play. It becomes a 1-capacity (non-unique) Anarch vampire of the same clan as the acting vampire and must hunt this turn. You can search your library (shuffle afterward), hand and/or ash heap for a Discipline master card and put it on this new vampire.","","NB2:PB2, V5C:PTz2, Promo-20240530","","Mark Kelly","1"
 "100338","Childling Muse","","Retainer","Malkavian","","","1","","","","Changeling with 1 life.
 This Malkavian gets +1 bleed.","","KoT:U/A1","","Heather V. Kreiter",""
 "100339","Children of Osiris","","Master","","","","2","","","","Master.
@@ -1223,9 +1223,9 @@ William Shakespeare, ""Hamlet"", act I, scene 3","BH:C/PN","","Rebecca Guay",""
 "100443","Creeping Infection","","Combat","","","Thanatosis","","1","","","[thn] Strike: hand strike, and put this card on the opposing minion. You still control this card. When this striking vampire announces an action, you may burn this card to prevent this minion from blocking. A minion may have only one Creeping Infection.
 [THN] As [thn] above, and this striking vampire gets +1 bleed when bleeding this minion's controller.","","LoB:C","","Jeff Holt",""
 "102213","Creeping Sabotage","","Action","Nosferatu","","","","X","","","+1 stealth action.
-X is the number of copies of this card you control. Put this card in play. During your unlock phase, your prey burns 1 pool. Minions can burn this card as a (D) action.","","V5:PN4, NB:PN2","","Javier Santos",""
+X is the number of copies of this card you control. Put this card in play. During your unlock phase, your prey burns 1 pool. Minions can burn this card as a (D) action.","","V5:PN4, NB:PN2, Promo-20250711","","Javier Santos",""
 "100444","Creepshow Casino","","Master","","","","2","","","","Unique location.
-You can lock this card as a vampire you control announces an undirected action to give that vampire +1 stealth, even if stealth is not yet needed.","","FN:R2, Third:PB, SP:LB1, V5:PH1/PTo1, SV5:PPower1","","William O'Connor",""
+You can lock this card as a vampire you control announces an undirected action to give that vampire +1 stealth, even if stealth is not yet needed.","","FN:R2, Third:PB, SP:LB1, V5:PH1/PTo1, Promo-20250210, SV5:PPower1","","William O'Connor",""
 "100445","Crematorium","","Master","Harbinger of Skulls","","","1","","","","Master: unique location.
 Lock during your unlock phase to burn a vampire in torpor with no blood.","","Promo-20061026","","Peter Bergting",""
 "100446","CrimethInc.","","Action Modifier","","","Protean/Quietus/Thaumaturgy","","","","","Requires an Anarch. Only usable after resolution of a successful action requiring an Anarch or making this vampire Anarch.
@@ -1344,11 +1344,11 @@ Charles Baudelaire, ""To the Reader""","SV5:PCaine4","","Carlos Díaz",""
 Choose a ready Sabbat vampire you control. Once this turn, when the chosen Sabbat vampire performs a successful action, he or she may burn a blood to unlock after resolving that action.","Like everyone, your fate is inescapable. The wise man looks to meet his fate head-on.
 Chi, Ghoul","Third:C","","Heather Kreiter",""
 "100492","Daring the Dawn","","Action Modifier","","","Fortitude","","","","","[for] Vampires cannot block this action. This vampire takes 2 unpreventable environmental aggravated damage after action resolution.
-[FOR] As above, but this vampire takes 1 unpreventable environmental aggravated damage.","","Sabbat:R, SW:R/PV, FN:PR, LoB:PI, Third:R, FB:PV1, V5:PV1, NB:PV1, SV5:PPower1","","Pete Venters",""
+[FOR] As above, but this vampire takes 1 unpreventable environmental aggravated damage.","","Sabbat:R, SW:R/PV, FN:PR, LoB:PI, Third:R, FB:PV1, V5:PV1, NB:PV1, Promo-20250210, SV5:PPower1","","Pete Venters",""
 "100493","Dark Influences","","Master","","","","2","","","","Out-of-turn.
 Cancel a minion card as it is played, its cost is not paid, and put this card in play. That card cannot be played again this turn. The next card played that would cancel another Methuselah's minion card as it is played is canceled, its cost is not paid, and this card is burned instead.","","KoT:U/A1","","Samuel Araya",""
 "100494","Dark Mirror of the Mind","","Action","","","","","","","","+1 stealth action. Requires a vampire with capacity 8 or more.
-Gain 2 pool.","","KoT:U/A2","","Marian Churchland",""
+Gain 2 pool.","","KoT:U/A2, Promo-20260325","","Marian Churchland",""
 "100495","Dark Steel","","Combat","","","Obtenebration & Potence","","","","","Only usable before range is determined. A vampire can play only one Dark Steel each combat.
 [obt][pot] The opposing minion takes 1 environmental damage each round of combat during normal strike resolution at close range. This vampire gets 1 optional maneuver this round, only usable to get to close range.
 [OBT][POT] As above, but for 2 environmental damage.","","DM:C/4","","Javier Santos",""
@@ -1422,7 +1422,7 @@ Put this card on a slave Gargoyle with a capacity above 4. This Gargoyle gets +2
 Pugfar, slave Gargoyle","BL:R1, LoB:R, HttB:PGar","","Jeff Holt",""
 "100518","Deflection","","Reaction","","","Dominate","","1","","","Only usable if a minion is bleeding you, after blocks are declined.
 [dom] Lock this reacting vampire. Change the target of the bleed to another Methuselah other than the acting minion's controller (that Methuselah can attempt to block).
-[DOM] As above, but do not lock this vampire.","","Jyhad:C, VTES:C, SW:PV2, FN:PG2, CE:C/PTr3, BH:PTr4, HttB:PGar4, SP:PoS4/PwN3, 25th:6, FB:PV4, V5:PL6/PM5/PTr4/PV6, NB:PM2/PV4, V5C:PSal3/PTz3, NB3:PL3/PT2, SV5:PPower5","","Larry MacDougall; Gary Chatterton; Ginés Quiñonero",""
+[DOM] As above, but do not lock this vampire.","","Jyhad:C, VTES:C, SW:PV2, FN:PG2, CE:C/PTr3, BH:PTr4, HttB:PGar4, SP:PoS4/PwN3, 25th:6, FB:PV4, V5:PL6/PM5/PTr4/PV6, NB:PM2/PV4, V5C:PSal3/PTz3, Promo-20250210, NB3:PL3/PT2, SV5:PPower5","","Larry MacDougall; Gary Chatterton; Ginés Quiñonero",""
 "100519","Delaying Tactics","","Reaction","","","","","1","","","Only usable during the polling step of a political action.
 Cancel the referendum. Unlock the acting vampire. If a political action card [POLITICAL ACTION] was played to call this referendum, return it to its owner's hand (discard down afterward). Minions controlled by the acting Methuselah cannot perform the same political action again this turn.","","Jyhad:U, VTES:U, CE:U/PN, Third:U, KoT:U, SP:LB2/PwN2, V5A:PB2, V5C:PSal2","","Quinton Hoover; Brian LeBlanc",""
 "100520","Delivery Truck","","Equipment","","","","","","","","Vehicle.
@@ -1493,7 +1493,7 @@ Only usable when control of a vampire you control is about to change or when a v
 "100544","Din of the Damned","","Action Modifier","Harbinger of Skulls","","","","","","","Only usable on an undirected action as the action is announced.
 Equipment and conviction [1 CONVICTION] cards cannot grant intercept this action (any intercept they grant is lost). Reaction cards (and powers) that grant intercept for this action cost an additional blood or life.","","HttB:C","","Avery Butterworth",""
 "100545","Direct Intervention","","Master","","","","1","","","","Out-of-turn.
-Cancel a minion card as it is played, and its cost is not paid. (If it was an action card, the acting minion does not lock. If it was a strike card, the minion chooses another strike.)","","Sabbat:U, SW:PB, Third:U, POD:DTC","","Harold Arthur McNeill; Ginés Quiñonero",""
+Cancel a minion card as it is played, and its cost is not paid. (If it was an action card, the acting minion does not lock. If it was a strike card, the minion chooses another strike.)","","Sabbat:U, SW:PB, Third:U, Promo-20210615, POD:DTC","","Harold Arthur McNeill; Ginés Quiñonero",""
 "100546","Dirty Contract","","Master","Samedi","","","","","","Y","Contract.
 Choose any Samedi and put this card on any minion. The chosen Samedi can enter combat with this minion as a +1 stealth (D) action. This card cannot be put on a Nosferatu or a Giovanni.","When it comes time for business, however, Samedi are more than happy to get their hands dirty.","BL:C1, LoB:C, POD:DTC","","Brian LeBlanc",""
 "100547","Dirty Little Secrets","","Action Modifier","Nosferatu antitribu","","","","","","","Only usable on a successful bleed.
@@ -1619,7 +1619,7 @@ Samuel Taylor Coleridge, ""Kubla Khan""","Jyhad:C, VTES:C, Sabbat:C, SW:PB2, CE:
 "100587","Dream World","","Action","","","Presence","","","","","[pre] (D) Bleed at +1 bleed.
 [PRE] +1 stealth action. Each of your minions gets +1 bleed for the remainder of the turn or until a bleed action is blocked. Only one Dream World can be played at superior each turn.","","LotN:C/PS4","","Jim Di Bartolo",""
 "100588","Dreams of the Sphinx","","Master","","","","1","","","","Unique.
-Put this card in play. Add 1 counter to this card each time you lock it. You can lock this card to get +2 hand size until the end of the turn. You can lock this card during your unlock phase to gain 1 pool if you have the Edge. You can lock this card to add 1 blood to a vampire in your uncontrolled region. Burn this card if it has 3 counters.","","AH:R2, FN:PG, KMW:PG/PAn, Third:R2, HttB:PSam, SP:PwN1, 25th:1, V5:PM1, V5A:PMin1, 30th:1, NB3:PH1, SV5:PCathari1","","Sandra Everingham; Gary Chatterton; Sandra Everingham",""
+Put this card in play. Add 1 counter to this card each time you lock it. You can lock this card to get +2 hand size until the end of the turn. You can lock this card during your unlock phase to gain 1 pool if you have the Edge. You can lock this card to add 1 blood to a vampire in your uncontrolled region. Burn this card if it has 3 counters.","","AH:R2, FN:PG, KMW:PG/PAn, Third:R2, HttB:PSam, SP:PwN1, 25th:1, V5:PM1, V5A:PMin1, Promo-20230830, 30th:1, NB3:PH1, SV5:PCathari1","","Sandra Everingham; Gary Chatterton; Sandra Everingham",""
 "100589","Drink the Blood of Ahriman","","Action","Lasombra","","","","","","","+1 stealth action.
 Put this card on this Lasombra. This Lasombra gets +1 strength and cards requiring Obtenebration [obt] cost them 1 fewer blood. During your unlock phase, this Lasombra burns 1 blood or this card is burned. Burn this card if any ranged aggravated damage is inflicted on this vampire (even if prevented).","","SoC:R, POD:DTC","","Eric Lofgren",""
 "100590","Drop Point Network","","Master","","","","1","","","","Master. Requires a ready Black Hand vampire.
@@ -1769,7 +1769,7 @@ Marcus Aurelius, ""Meditations""","SV5:PPower3","","Javier Santos",""
 Pale warriors, death-pale were they all;
 They cried, ""La belle dame sans merci
 Thee hath in thrall!""
-John Keats, ""La Belle Dame Sans Merci""","Jyhad:C, VTES:C, SW:PB3, FN:PS3, CE:C/PB5/PTo2, Anarchs:PAB3, KMW:PAn3, LoB:PI5, Third:C, SP:LB6, FB:PTo6, V5:PTo6/PV8, V5A:PB6/PMin7, NB:PTo5/PV4, SV5:PPower6","","Harold Arthur McNeill; Carmen Cornet",""
+John Keats, ""La Belle Dame Sans Merci""","Jyhad:C, VTES:C, SW:PB3, FN:PS3, CE:C/PB5/PTo2, Anarchs:PAB3, KMW:PAn3, LoB:PI5, Third:C, SP:LB6, FB:PTo6, V5:PTo6/PV8, V5A:PB6/PMin7, NB:PTo5/PV4, Promo-20240530, SV5:PPower6","","Harold Arthur McNeill; Carmen Cornet",""
 "100641","Enchanted Marionette","","Equipment","Malkavian antitribu","","","3","","","","Unique.
 This Malkavian antitribu gets +1 bleed and +1 stealth during bleed actions.","You see a doll. I see a chorus of voices obeying mine.
 Vasantasena, Malkavian antitribu","Sabbat:R, SW:R, Third:PM, POD:DTC","","Sandra Everingham",""
@@ -1913,11 +1913,11 @@ F. W. Bourdillon, ""The Night Has a Thousand Eyes""","Sabbat:C, SW:PL2, POD:DTC"
 "100686","Eyes of the Serpent","","Action Modifier/Combat","","","Serpentis","","","","","[ser] This acting minion cannot be blocked by allies until the end of this action.
 [SER] Strike: combat ends. Only usable in combat with an ally.","","AH:C2","","Alan Rabinowitz",""
 "102222","Eyes of the Wild","","Reaction","Gangrel","","","","","","","Only usable by a locked Gangrel.
-This Gangrel unlocks and attempts to block. During this action, this Gangrel can burn 1 blood to get +1 intercept. Lock this Gangrel after action resolution if they did not block this action.","","V5A:PG6, NB2:PG3","","Clint Langley",""
+This Gangrel unlocks and attempts to block. During this action, this Gangrel can burn 1 blood to get +1 intercept. Lock this Gangrel after action resolution if they did not block this action.","","V5A:PG6, NB2:PG3, Promo-20240624","","Clint Langley",""
 "100687","Faceless Night","","Action Modifier","","","Obfuscate","","","","","[obf] +1 stealth.
 [OBF] As above, and minions who attempt to block this action and fail become locked before action resolution.","You are eternity's hostage,
 a captive of time.
-Boris Pasternak, ""Night""","Jyhad:C, VTES:C, CE:C/PM4, BH:PM4/PN4, KMW:PB3, Third:C, V5:PM4, V5A:PMin4, NB:PM2, NB2:PMi1","","Harold Arthur McNeill; Samuel Araya",""
+Boris Pasternak, ""Night""","Jyhad:C, VTES:C, CE:C/PM4, BH:PM4/PN4, KMW:PB3, Third:C, V5:PM4, V5A:PMin4, NB:PM2, NB2:PMi1, Promo-20240530","","Harold Arthur McNeill; Samuel Araya",""
 "100688","Fade from View","","Combat","","","Obfuscate","","1","","","[obf] Press.
 [OBF] Strike: dodge.","Fade far away, dissolve, and quite forget
 What thou amongst the leaves hast never known...
@@ -1951,7 +1951,7 @@ There is no Sabbat. Instead, Sabbat vampires are considered Independent.","","Ge
 "100697","False Resonance","","Action Modifier","","","Chimerstry","","1","","","[chi] Cancel a reaction card requiring Auspex [aus] or Dementation [dem] as it is played, and its cost is not paid.
 [CHI] +1 stealth, and once this action, this vampire can burn 1 blood to use the [chi] effect above.","","LotN:C, POD:DTC","","Alexander Dunnigan",""
 "100698","Fame","","Master","","","","","","","","Unique.
-Put this card on a ready vampire. After this vampire goes to torpor, their controller burns 3 pool. During each Methuselah's unlock phase, if this vampire is in torpor, that Methuselah burns 1 pool.","","Jyhad:U, VTES:U, SW:PB, CE:PB, Anarchs:PG, BH:PN2, KMW:PAl, Third:PTz, KoT:U/PT2, HttB:PGar/PSal, SP:DoF1/PwN1, FB:PN1, V5:PN1, V5A:PB1/PG1, NB:PN1, NB3:PR1/PT1","","Kaja Foglio; Brian LeBlanc",""
+Put this card on a ready vampire. After this vampire goes to torpor, their controller burns 3 pool. During each Methuselah's unlock phase, if this vampire is in torpor, that Methuselah burns 1 pool.","","Jyhad:U, VTES:U, SW:PB, CE:PB, Anarchs:PG, BH:PN2, KMW:PAl, Third:PTz, KoT:U/PT2, HttB:PGar/PSal, SP:DoF1/PwN1, FB:PN1, V5:PN1, V5A:PB1/PG1, NB:PN1, NB3:PR1/PT1, Promo-20250923","","Kaja Foglio; Brian LeBlanc",""
 "100699","Familial Bond","","Reaction","","","","","1","","","Requires a Laibon.
 Only usable on an action directed at another Laibon you control or on a bleed against you. +1 intercept. If this block fails, the acting minion may choose to make the action fail. If the action succeeds, this Laibon may lock (after resolution) to enter combat with the acting minion.","","EK:C","","Brian LeBlanc",""
 "102289","Family Gathering","","Master","Hecata","","","","","","","Trifle.
@@ -2134,7 +2134,7 @@ This vampire wakes (they ignore the requirement to be unlocked for playing react
 "100764","Foresee","","Power","","","Vision","","","","","[COMBAT] [1 CONVICTION] Only usable before range is determined on the first round of combat resulting from a block. Look at the opposing minion's controller's hand. You may then choose to cancel combat. If you do, and this imbued was blocking, the action continues as if unblocked.","","NoR:R","","Eric Lofgren",""
 "100765","Foreshadowing Destruction","","Action Modifier","","","Dominate","","","","","Only usable during a bleed action.
 [dom] +1 bleed (limited).
-[DOM] +3 bleed if the target Methuselah has 9 or fewer pool (limited).","","AH:C2, FN:PG3, Third:C, 25th:1, V5:PM2, V5C:PTz3","","Harold Arthur McNeill; Javier Santos",""
+[DOM] +3 bleed if the target Methuselah has 9 or fewer pool (limited).","","AH:C2, FN:PG3, Third:C, 25th:1, V5:PM2, V5C:PTz3, Promo-20240624","","Harold Arthur McNeill; Javier Santos",""
 "100766","Forest of Shadows","","Master","Malkavian","","","1","","","","Master: unique location.
 You may lock this card to give a Malkavian you control +X stealth until the end of the turn, where X is the amount of blood the Malkavian burns. You may only increase your stealth to 1 greater than the blocking minion's current intercept. Any minion can burn this location as a (D) action.","","DS:U, CE:PM","","Ken Meyer, Jr.",""
 "100767","Forger's Hammer","","Action Modifier","","","Potence","","","","","Only usable when an action to equip a non-unique melee weapon from your hand is successful.
@@ -2193,7 +2193,7 @@ Put this card on a younger Laibon in your uncontrolled region and move 4 blood f
 "100781","Fourth Cycle, The","","Event","","","","","","","","Requires 2 or more Gehenna events in play.
 After this card enters play, burn all Gehenna events and conviction cards, then send all vampires with capacity 3 or less to torpor. Gehenna events cannot be played.","","Promo-20090401, EoG:1","","Jeremy McHugh",""
 "100782","Fourth Tradition: The Accounting","Fourth Tradition: The Accounting, The","Action","","","","","1","","","+1 stealth action. Requires a prince or justicar.
-Add 3 blood to a younger vampire in your uncontrolled region.","Those thou dost create are thine own children.","Jyhad:U, VTES:U, CE:U, KoT:U/PV3, NB:PV1, NB2:PBH2","","Mark Poole; Kieran Yanner",""
+Add 3 blood to a younger vampire in your uncontrolled region.","Those thou dost create are thine own children.","Jyhad:U, VTES:U, CE:U, KoT:U/PV3, NB:PV1, NB2:PBH2, Promo-20250131","","Mark Poole; Kieran Yanner",""
 "100783","Fractura","","Combat","","","Striga/Celerity","","X","","","[cel] X is 0. Strike: dodge.
 [str] This vampire gets X additional strikes {(limited)} each round. Those additional strikes can only be hand strikes. [str] is not a Discipline.
 [STR] As [str] above, and this vampire gets +1 strength for the remainder of this combat.","","HttB:R","","Chad Michael Ward",""
@@ -2354,7 +2354,7 @@ Only usable if you have at least one unlocked Ravnos in play. Lock one of your R
 "100844","Goth Band","","Ally","Toreador antitribu","","","2","","","","Unique mortal with 2 life. 1 strength, 0 bleed.
 As a +1 stealth (D) action, the Goth Band may move one counter from any master card controlled by another Methuselah to a master card you control that uses counters. The counter is changed to a counter of the type appropriate to the new card.","","Sabbat:U","","Matt Wilson",""
 "100845","Govern the Unaligned","","Action","","","Dominate","","1","","","[dom] (D) Bleed with +2 bleed.
-[DOM] +1 stealth action. Add 3 blood to a younger vampire in your uncontrolled region.","","Jyhad:C, VTES:C, SW:PL2/PV, FN:PG2, CE:C/PV4, Anarchs:PAG, KMW:PAl3, Third:PTr5/SKTr3, HttB:PKia6/PSal4, SP:PoS6, 25th:7, FB:PTr6/PV6, V5:PL7/PM12/PTr12, V5C:PSal4/PTz6, SV5:PDeath4, NB3:PT4","","Mark Poole; Oliver Meinerding; Carmen Cornet",""
+[DOM] +1 stealth action. Add 3 blood to a younger vampire in your uncontrolled region.","","Jyhad:C, VTES:C, SW:PL2/PV, FN:PG2, CE:C/PV4, Anarchs:PAG, KMW:PAl3, Third:PTr5/SKTr3, HttB:PKia6/PSal4, SP:PoS6, 25th:7, FB:PTr6/PV6, V5:PL7/PM12/PTr12, V5C:PSal4/PTz6, Promo-20240530, Promo-20250210, SV5:PDeath4, NB3:PT4","","Mark Poole; Oliver Meinerding; Carmen Cornet",""
 "100846","Gramle","","Action","","","","1","","","","+1 stealth action. Do not replace until after this action.
 Choose a card in play or in any ash heap by name. Search your library or crypt for the chosen card, show it to all Methuselahs, and move it to your hand (discard afterward) or uncontrolled region.","","LotN:C","","Becky Jollensten",""
 "100847","Gran Madre di Dio, Italy","","Equipment","","","","","","","","In play, this is a unique location and does not count as equipment.
@@ -2669,7 +2669,7 @@ Put Ilomba on any minion (this is a +1 stealth (D) action if that minion is cont
 [VIC] As above, with 1 optional press.","","KMW:R, POD:DTC","","Brian LeBlanc",""
 "100959","Immortal Grapple","","Combat","","","Potence","","","","","Grapple. Only usable at close range before strikes are chosen. A vampire can play only one Immortal Grapple each round.
 [pot] Strikes that are not hand strikes cannot be used this round (by either combatant).
-[POT] As above, with 1 optional press. If another round of combat occurs, that round is at close range (skip the determine range step for that round).","","Jyhad:R2, VTES:R, Sabbat:U, SW:U/PB, FN:PG, CE:U/PB2, Third:U, LotN:PG2, KoT:U/PB3, HttB:PGar3, V5:PN4, V5A:PB6, NB:PN2, NB2:PB3, NB3:PL6","","L. A. Williams; Clint Langley; Avery Butterworth",""
+[POT] As above, with 1 optional press. If another round of combat occurs, that round is at close range (skip the determine range step for that round).","","Jyhad:R2, VTES:R, Sabbat:U, SW:U/PB, FN:PG, CE:U/PB2, Third:U, LotN:PG2, KoT:U/PB3, HttB:PGar3, V5:PN4, V5A:PB6, NB:PN2, NB2:PB3, NB3:PL6, Promo-20250923","","L. A. Williams; Clint Langley; Avery Butterworth",""
 "100960","Imperator","","Political Action","","","","","","","","Title.
 Choose a Camarilla vampire with capacity 8 or more. If this referendum is successful, put this card on the chosen vampire to represent the unique Camarilla title of Imperator (worth 3 votes). This vampire may play a Blood Hunt card from your hand or ash heap as a prince. This vampire gets 3 additional votes in blood hunt referendums.","","Promo-20090401","","Justin Norman",""
 "100961","Imperial Decree","","Action","","","","","1","","","Requires a ready justicar or Inner Circle member. +1 stealth action.
@@ -2733,7 +2733,7 @@ For the remainder of combat, the amount of damage inflicted on this imbued by ha
 The Informant cannot act or block. During your unlock phase, any Methuselah who controls a ready Ishtarri may look at your hand. During your discard phase, your predator takes control of the Informant.","","LoB:R","","William O'Connor",""
 "102383","Information Exchange","","Political Action","Nosferatu","","","","","","","Allocate 3 points among one or more Methuselahs and choose one of those Methuselahs. Successful referendum means you look at the chosen Methuselah's hand and discard up to one card of your choice from it, and for each point allocated, each Methuselah burns 1 pool.","","V5:SoNY2","","Sami Rytkönen",""
 "100984","Information Highway","","Master","","","","","","","","Unique location.
-+2 transfers.","","Jyhad:U, VTES:U, Sabbat:U, SW:PT, CE:PTr/PV, LoB:PI, Third:U, HttB:PSal, SP:PoS1, 25th:1, V5:PL1/PV1, 30th:2","","William O'Connor; Sue Ann Harkey; Melissa Uran",""
++2 transfers.","","Jyhad:U, VTES:U, Sabbat:U, SW:PT, CE:PTr/PV, LoB:PI, Third:U, HttB:PSal, SP:PoS1, 25th:1, V5:PL1/PV1, 30th:2, Promo-20250122","","William O'Connor; Sue Ann Harkey; Melissa Uran",""
 "100985","Information Network","","Master","Nosferatu antitribu","","","1","","","","Unique master.
 Put this card in play. Lock to give a Nosferatu antitribu you control +1 intercept.","Knowledge is of two kinds: we know a subject ourselves, or we know where we can find information upon it.
 Samuel Johnson, in James Boswell's ""The Life of Samuel Johnson, LL.D.""","BH:R2, Third:R","","James Stowe",""
@@ -2907,7 +2907,7 @@ Put this card on a ready vampire. This vampire doesn't unlock as normal. During 
 "101055","Kindred Spirits","","Action","","","Dementation","","","","","[dem] (D) Bleed any Methuselah. Gain 1 pool if the bleed is successful (for 1 or more).
 [DEM] As above, with +1 bleed.","Like kindred drops, been mingled into one.
 William Cowper, ""The Timepiece""","Sabbat:C, SW:C, CE:C, BH:PM5, Third:C/PM5/SKM3, KoT:C/PM6, FB:PM8, POD:DTC","","Greg Loudon; Jenny Frison",""
-"101056","Kine Resources Contested","","Political Action","","","","","","","","Allocate 4 points among two or more Methuselahs. Successful referendum means each Methuselah burns 1 pool for each point allocated.","","Jyhad:C, VTES:C, CE:C/PTo2, Anarchs:PAB3, BH:PM5, LoB:PG3, Third:PB6/SKB4, KoT:C/PT4/PV6, SP:LB6/PoS8, 25th:4, FB:PTo4/PV5, V5:PL3/PTo8/PV7, NB:PM4/PTo3, 30th:2, SV5:PPower5","","Heather Hudson; Brian LeBlanc",""
+"101056","Kine Resources Contested","","Political Action","","","","","","","","Allocate 4 points among two or more Methuselahs. Successful referendum means each Methuselah burns 1 pool for each point allocated.","","Jyhad:C, VTES:C, CE:C/PTo2, Anarchs:PAB3, BH:PM5, LoB:PG3, Third:PB6/SKB4, KoT:C/PT4/PV6, SP:LB6/PoS8, 25th:4, FB:PTo4/PV5, V5:PL3/PTo8/PV7, NB:PM4/PTo3, 30th:2, Promo-20250210, SV5:PPower5","","Heather Hudson; Brian LeBlanc",""
 "101057","King of the Mountain","","Combat","","","Fortitude","","2","","","[for] Prevent all damage from the opposing minion's strike. If the strike was made with a melee weapon, that weapon is destroyed.
 [FOR] Play after range is determined and before strikes are chosen. If the opposing minion inflicts damage with a hand strike this round (even if the damage is prevented), he or she takes an equal amount of damage during strike resolution as well.","","FN:C2","","Brian LeBlanc",""
 "101058","King's Favor","","Reaction","Guruhi","","","","","","","Only usable during a referendum. Boon.
@@ -2986,7 +2986,7 @@ Prevent four non-aggravated damage from the opposing minion's strike.","","KMW:C
 "101084","Left for Dead","","Master","","","","","","","","Master: out-of-turn.
 Only usable when an ally would be burned in combat. Combat ends. Put this card on that ally; that ally is not burned. Put 1 life on the ally from the blood bank if he or she has no life. Lock the ally. This ally does not unlock as normal. If he or she enters combat, he or she is burned. Burn this card during his or her next unlock phase.","","FN:R2, Third:R","","Brian LeBlanc",""
 "101085","Legacy","","Action","","","","","","","Yes","+2 stealth action. Requires an unmerged advanced vampire.
-Unlock this vampire, search your crypt (shuffle afterward), uncontrolled region, and/or ash heap for their base version, and merge them with it.","","AU:C/2, Anthology:4","","Ginés Quiñonero",""
+Unlock this vampire, search your crypt (shuffle afterward), uncontrolled region, and/or ash heap for their base version, and merge them with it.","","AU:C/2, Anthology:4, Promo-20260414","","Ginés Quiñonero",""
 "101086","Legacy of Caine","","Master","","","","","","","","Master.
 Put this card on a vampire with a capacity above 6 controlled by another Methuselah. This vampire cannot hunt as normal. He or she may hunt by stealing 1 blood from another vampire as a (D) action.","","Sabbat:R, SW:R/PL, Third:R","","Harold Arthur McNeill",""
 "101087","Legacy of Pander","","Political Action","","","","","","","","Requires a Sabbat vampire.
@@ -3100,7 +3100,7 @@ Samuel Taylor Coleridge, ""The Rime of the Ancient Mariner""","Jyhad:C, VTES:C, 
 "101126","Lost in Translation","","Reaction","","","","","2","","","Only usable when an ally or younger vampire is bleeding you, after blocks are declined.
 Lock this reacting vampire. Choose another Methuselah other than the acting minion's controller. The acting minion is now bleeding the chosen Methuselah. Only one Lost in Translation may be played each action.","","LotN:C/PA","","Becky Jollensten",""
 "102273","Loup","","Action Modifier","Toreador","","","","","","","Only one Loup can be played each turn.
-Put this card in play. Toreador get +1 stealth. Burn this card at the end of the turn or after a Toreador performs a successful action.","","30th:6","","Raquel Cornejo",""
+Put this card in play. Toreador get +1 stealth. Burn this card at the end of the turn or after a Toreador performs a successful action.","","30th:6, Promo-20250711","","Raquel Cornejo",""
 "101127","Louvre, Paris, The","Louvre, Paris, Le","Master","Toreador","","","","","","","Unique location.
 You can lock this location to lock a Toreador. If you control the Prince of Paris, you can lock this location to lock a minion. Minions can steal this location as a (D) action.","","DS:C2, CE:PTo, 30th:1","","Ken Meyer, Jr.",""
 "101128","Loving Agony","","Combat","","","Valeren/Animalism","","1","","","Only usable at close range.
@@ -3152,7 +3152,7 @@ Brujah, Castro Valley 2002 Fall Storyline","Anarchs:R, KoT:R","","Aaron Voss",""
 [DOM] or [POT] Add 1 blood to each Sabbat vampire in your uncontrolled region.","","SV5:PPower2","","Pablo D. Hidalgo",""
 "101144","Majesty","","Combat","","","Presence","","1","","","[pre] Strike: combat ends.
 [PRE] As above, and unlock this vampire before combat ends.","All these will I give You, if You fall down and worship me.
-Matthew 4:9 (NASB)","Jyhad:C, VTES:C, CE:C/PV4, Anarchs:PAB2, LoB:PI2, LotN:PS4, KoT:C/PV4, SP:LB4, FB:PTo4, V5:PTo6/PV6, NB:PTo6/PV6, V5C:PR4, 30th:6, SV5:PPower3","","Brian Snoddy; Joel Biske; Ginés Quiñonero",""
+Matthew 4:9 (NASB)","Jyhad:C, VTES:C, CE:C/PV4, Anarchs:PAB2, LoB:PI2, LotN:PS4, KoT:C/PV4, SP:LB4, FB:PTo4, V5:PTo6/PV6, NB:PTo6/PV6, V5C:PR4, 30th:6, Promo-20250210, SV5:PPower3","","Brian Snoddy; Joel Biske; Ginés Quiñonero",""
 "101145","Major Boon","","Master","","","","","","","","Master: out-of-turn. Boon. {Only usable if another Methuselah is being bled by a minion you do not control and the bleed amount is 1 or more, after blocks are declined.}
 Put this card in play{}. You burn pool for {this} bleed instead of the target Methuselah {(and the bleed is still successful), or this card if you don't burn at least 1 pool.}. {If you are about to} be successfully bled, you {can} burn this card to have that Methuselah burn pool instead of you {(and the bleed is still successful)}.","","Jyhad:U, VTES:U, CE:U, KMW:PG, LoB:PA, Third:U, KoT:U/PB2","","Kaja Foglio; Ron Spencer",""
 "101146","Make an Example","","Action Modifier","Guruhi","","","","","","","Only usable by a non-acting Guruhi when an acting Laibon you control is blocked (before combat).
@@ -3602,7 +3602,7 @@ The employer can burn 1 blood to set the range for the round before range is det
 "102278","Ominous Chorus","","Action Modifier/Reaction","Lasombra","","","","","","","Only usable during the polling step of a political action.
 This Lasombra gets +3 votes.","","V5:PL4","","Anastasiia Horbunova",""
 "101321","On the Qui Vive","","Reaction","","","","","","","","Only usable by a locked minion. A minion can play only one On the Qui Vive between their unlock phases.
-This minion wakes (they ignore the requirement to be unlocked for playing reaction cards and attempting to block until the end of the action). If this minion is an ally, they do not unlock as normal during their next unlock phase.","","Third:C/PB2/PM2/PTr2/SKB2/SKM2/SKTr2, KoT:C/PB3/PM3/PT2, HttB:PKia3/PSam4, SP:DoF4/LB4/PoS2/PwN6, 25th:3, FB:PM5/PN2/PTo5/PTr3/PV3, V5:PM5/PN5/PTr4, V5A:PB2/PBh4/PG5/PMin4, NB:PTo2, NB2:PBH1/PMi2, V5C:PR4/PSal2/PTz4, 30th:2, SV5:PCathari3/PPower5, NB3:PR3","","David Day; Christian Byrne",""
+This minion wakes (they ignore the requirement to be unlocked for playing reaction cards and attempting to block until the end of the action). If this minion is an ally, they do not unlock as normal during their next unlock phase.","","Third:C/PB2/PM2/PTr2/SKB2/SKM2/SKTr2, KoT:C/PB3/PM3/PT2, HttB:PKia3/PSam4, SP:DoF4/LB4/PoS2/PwN6, 25th:3, FB:PM5/PN2/PTo5/PTr3/PV3, V5:PM5/PN5/PTr4, V5A:PB2/PBh4/PG5/PMin4, NB:PTo2, NB2:PBH1/PMi2, V5C:PR4/PSal2/PTz4, 30th:2, Promo-20250923, SV5:PCathari3/PPower5, NB3:PR3","","David Day; Christian Byrne",""
 "102256","One With the Land","","Reaction","Tzimisce","","Protean","","","","","Only usable during an action directed at you (or a card you control).
 [pro] +2 intercept.
 [PRO] Only usable by a locked vampire. This vampire unlocks and attempts to block. If they block, neither combatant can strike during the first round of the resulting combat.","","V5C:PTz4, NB3:PT1","","Riccardo Fabiani",""
@@ -3968,7 +3968,7 @@ If this referendum is successful, put this card on the acting vampire to represe
 "101466","Praxis Seizure: Monaco","","Political Action","","","","","","","","Requires a Camarilla vampire. Title.
 If this referendum is successful, put this card on the acting vampire to represent the unique Camarilla title of Prince of Monaco. This could lead to a contested title. If the prince is Toreador, his or her capacity increases by 1.","","AH:R2","","Max Shade Fellwalker","Toreador"
 "101467","Praxis Seizure: Paris","","Political Action","","","","","","","","Requires a Camarilla vampire. Title.
-If this referendum is successful, put this card on the acting vampire to represent the unique Camarilla title of Prince of Paris. This could lead to a contested title. If the prince is Toreador, his or her capacity increases by 1.","","DS:U2","","L. A. Williams","Toreador"
+If this referendum is successful, put this card on the acting vampire to represent the unique Camarilla title of Prince of Paris. This could lead to a contested title. If the prince is Toreador, his or her capacity increases by 1.","","DS:U2, Promo-20260901","","L. A. Williams","Toreador"
 "101468","Praxis Seizure: Rome","","Political Action","","","","","","","","Requires a Camarilla vampire. Title.
 If this referendum is successful, put this card on the acting vampire to represent the unique Camarilla title of Prince of Rome. This could lead to a contested title. If the prince is Brujah, his or her capacity increases by 1.","","DS:U2, KMW:PAl","","L. A. Williams","Brujah"
 "101469","Praxis Seizure: Seattle","","Political Action","","","","","","","","Requires a Camarilla vampire. Title.
@@ -3976,7 +3976,7 @@ If this referendum is successful, put this card on the acting vampire to represe
 "101470","Praxis Seizure: Stockholm","","Political Action","","","","","","","","Requires a Camarilla vampire. Title.
 If this referendum is successful, put this card on the acting vampire to represent the unique Camarilla title of Prince of Stockholm. This could lead to a contested title. If the prince is Malkavian, his or her capacity increases by 1.","","DS:U2","","Tom Wänerstrand","Malkavian"
 "101471","Praxis Seizure: Venice","","Political Action","","","","","","","","Title. Requires a Camarilla vampire.
-Successful referendum means this card is put on this vampire to represent the unique Camarilla title of Prince of Venice, and if this vampire is not Giovanni, lock all Giovanni. In this referendum, each ready Giovanni gets +1 vote.","","DS:U2, POD:DTC","","Mark Tedin; Ginés Quiñonero",""
+Successful referendum means this card is put on this vampire to represent the unique Camarilla title of Prince of Venice, and if this vampire is not Giovanni, lock all Giovanni. In this referendum, each ready Giovanni gets +1 vote.","","DS:U2, Promo-20201214, POD:DTC","","Mark Tedin; Ginés Quiñonero",""
 "101472","Praxis Seizure: Washington, D.C.","","Political Action","","","","","","","","Requires a Camarilla vampire. Title.
 If this referendum is successful, put this card on the acting vampire to represent the unique Camarilla title of Prince of Washington, D.C.","","Jyhad:R, VTES:R, CE:R, KoT:PT","","John Bridges; William O'Connor",""
 "102307","Praxis Seizure: York","","Political Action","","","","","","","","Title. Requires a Camarilla vampire.
@@ -4053,7 +4053,7 @@ Put this card on a vampire. This vampire gets +1 level of Protean [pro] and +1 c
 "101499","Protect Thine Own","","Political Action","","","","","1","","","Requires a justicar or Inner Circle member.
 Choose a non-Camarilla vampire with a capacity below 6. If the acting vampire is a member of the Inner Circle, you may choose any non-Camarilla vampire instead. If this referendum is successful, burn that vampire.","","AH:R2, CE:PV","2008","Phillip Tan",""
 "102214","Protected District","","Reaction","","","","","","","","Requires a primogen. Only usable during a bleed action against you or during the polling step of a political action.
-Reduce the bleed amount by 3 or this vampire gains +3 votes against the referendum.","","V5:PN4, NB:PN2","","Felipe Gaona",""
+Reduce the bleed amount by 3 or this vampire gains +3 votes against the referendum.","","V5:PN4, NB:PN2, Promo-20260414","","Felipe Gaona",""
 "101500","Protected Resources","","Master","","","","2","","","","Put this card in play. If you would burn more than 2 pool to a bleed, you burn 2 pool instead. After a minion you control successfully bleeds, burn this card.","","VTES:R, CE:R, Third:R, KoT:R, 30th:1","","Richard Thomas; Chris Stevens",""
 "101501","Protection Racket","","Reaction","","","","","","","","Requires an Anarch.
 +1 intercept, with an additional +1 intercept if the acting minion is titled.","","AU:C/2, V5A:PG4, NB2:PB2, V5C:PR4, NB3:PR2","","Ginés Quiñonero",""
@@ -4213,7 +4213,7 @@ During your master phase, you can move 1 counter from your pool to this location
 "101553","Ravnos Carnival","","Master","Ravnos","","","1","","","","Unique location.
 This location comes into play with 1 counter for each Ravnos you control. Ravnos you control can use those counters to pay some or all of the blood cost of action cards they play. If this location has no counters, burn it.","","AH:R2, FN:PR, LotN:PR, POD:DTC, NB3:PR1","","Pat Morrissey; Samuel Araya",""
 "101554","Raw Recruit","","Action","Gargoyle","","","","","","","+1 stealth action. Requires a slave.
-(D) Put this card in play and move a vampire in torpor to this card, face up and out of play. A vampire you control to whom this Gargoyle is enslaved can remove that vampire from the game as a +1 stealth action to turn this card into a Gargoyle with the same capacity, Fortitude [for], Potence [pot], Visceratika [vis] and flight [FLIGHT], enslaved to the acting vampire's clan and of the same sect as this Gargoyle.","","HttB:R/A2","","Jim Pavelec",""
+(D) Put this card in play and move a vampire in torpor to this card, face up and out of play. A vampire you control to whom this Gargoyle is enslaved can remove that vampire from the game as a +1 stealth action to turn this card into a Gargoyle with the same capacity, Fortitude [for], Potence [pot], Visceratika [vis] and flight [FLIGHT], enslaved to the acting vampire's clan and of the same sect as this Gargoyle.","","HttB:R/A2, Promo-20220611","","Jim Pavelec",""
 "101555","Rayzeel's Song","","Action","","","Valeren/Animalism","","","","","[ani] This vampire burns 1 blood to unlock an ally.
 [val] (D) Bleed with +1 bleed.
 [VAL] +1 stealth action. Add 1 life from the blood bank to an ally that has fewer life than his or her starting amount.","The song was originally intended to ease pain. We've refined that idea to make the tune more potent, even addictive.
@@ -4336,7 +4336,7 @@ The Remnant gets +1 strength for each life it has. The Remnant may enter combat 
 "101601","Remover","","Master","","","","","","","","Master.
 Put this card on a Black Hand vampire. This vampire can lock any card (including a minion) as a +1 stealth (D) action. A vampire can have only one Remover.","","BH:C","","Andre Gates",""
 "101602","Renegade Garou","Renagade Garou","Ally","Gangrel","","","5","","","","Werewolf with 3 life. 2 strength, 0 bleed.
-Renegade Garou gets an additional strike {(limited)} each round and an optional maneuver each combat. He may enter combat with a minion controlled by another Methuselah as a +1 stealth (D) action. If Renegade Garou has 2 or fewer life during your unlock phase, he gains 1 life from the blood bank.","","Jyhad:R2, VTES:R, Anarchs:R2, KoT:R","","Daniel Gelon; John Bridges",""
+Renegade Garou gets an additional strike {(limited)} each round and an optional maneuver each combat. He may enter combat with a minion controlled by another Methuselah as a +1 stealth (D) action. If Renegade Garou has 2 or fewer life during your unlock phase, he gains 1 life from the blood bank.","","Jyhad:R2, VTES:R, Anarchs:R2, KoT:R, Promo-20260414, Promo-20260426","","Daniel Gelon; John Bridges",""
 "101603","Renewed Vigor","","Action","","","Obeah/Fortitude","","1","","","+1 stealth action.
 [for] Put this card on this vampire. During your unlock phase, this vampire can burn this card to move from torpor to the ready region. A vampire can have only one Renewed Vigor.
 [obe] Move a vampire from torpor to their controller's ready region.
@@ -4358,7 +4358,7 @@ Search your library for three cards (shuffle afterward) and place them face down
 [for] Put this card on this vampire. As another minion plays an action or combat card requiring Dementation [dem], Dominate [dom], Obeah [obe] or Serpentis [ser], this vampire can burn 1 blood. If they do so, that card has no effect on them.
 [FOR] As above, and unlock this vampire after putting this card in play.","","BH:R, POD:DTC","","Matt Mitchell",""
 "101610","Resist Earth's Grasp","","Action Modifier/Combat","","","Celerity","","1","","","[cel] [COMBAT] Press, or maneuver with 1 optional press.
-[CEL] [ACTION MODIFIER] +1 stealth.","","LotN:C/PA2, KoT:C/PB5, SP:LB3, V5:PTo8, V5A:PBh2, NB:PTo4, NB2:PBH3","","Imaginary Friends Studios",""
+[CEL] [ACTION MODIFIER] +1 stealth.","","LotN:C/PA2, KoT:C/PB5, SP:LB3, V5:PTo8, V5A:PBh2, NB:PTo4, NB2:PBH3, Promo-20260414","","Imaginary Friends Studios",""
 "102388","Respected Representative","","Master","","","","","","","","Title.
 Add 1 blood to a non-titled non-Caitiff Camarilla vampire with capacity 4 or more you control and put this card on them to represent the Camarilla title of primogen.","","V5:SoNY2","","Raquel Cornejo",""
 "101611","Respire","","Power","","","Redemption","","","","","[ACTION] (D) Inflict 1 damage on a vampire with capacity less than 6. If this action is successful, you may move 1 conviction [1 CONVICTION] from your hand or ash heap to this imbued.
@@ -4411,7 +4411,7 @@ Put this card on a younger Caitiff. The vampire with this card is now considered
 [SER] As above, and put 1 additional corruption counter if the opposing minion inflicted 3 or more damage or 2 or more aggravated damage this round.","","KMW:R, LotN:PS, POD:DTC","","Jeff Holt",""
 "101627","Revelations","","Action","","","Auspex","","1","","","+1 stealth action.
 [aus] (D) Look at your prey's hand and discard one card of your choice from it.
-[AUS] Put this card in play. Your prey plays with an open hand. Any minion can burn this card as a (D) action.","","Sabbat:U, SW:U/PT, CE:PTr, BH:PTo2, Third:U, V5:PM4","","Ash Arnett",""
+[AUS] Put this card in play. Your prey plays with an open hand. Any minion can burn this card as a (D) action.","","Sabbat:U, SW:U/PT, CE:PTr, BH:PTo2, Third:U, V5:PM4, Promo-20260414","","Ash Arnett",""
 "101628","Revenant","","Retainer","Tzimisce","","","","1","","","Ghoul with 2 life.
 The employer gets +1 intercept.","","Sabbat:U, SW:PT, Third:U/PTz/SKTz1, POD:DTC, V5C:PTz3","","Pete Venters",""
 "101629","Reversal of Fortunes","","Political Action","","","","","","","","Successful referendum means direction of play is reversed. Prey is still to the left, however.","O Fortune, you are like the moon: ever waxing and waning.
@@ -4620,7 +4620,7 @@ Burn when a monster is acting to give this imbued +1 intercept for that action.
 Burn when this imbued declares an action to give monsters -1 intercept for this action.","","NoR:C","","Avery Butterworth",""
 "101706","Second Tradition: Domain","Second Tradition: Domain, The","Reaction","","","","","","","","Requires a prince or justicar.
 [REACTION] +2 intercept.
-[REACTION] Only usable by a locked prince or justicar. This vampire burns 1 blood to unlock and attempt to block with +2 intercept, even if intercept is not yet needed.","None may challenge thy word while in thy domain.","Jyhad:U, VTES:U, CE:U/PTo/PV2, KMW:PAl3, KoT:U/PV3, 25th:3, FB:PV2, V5:PL6/PTo4/PV4, V5A:PBh8, NB:PTo3/PV2, NB2:PBH4, 30th:2, NB3:PL3","","L. A. Williams; Durwin Talon; Cos Koniotis",""
+[REACTION] Only usable by a locked prince or justicar. This vampire burns 1 blood to unlock and attempt to block with +2 intercept, even if intercept is not yet needed.","None may challenge thy word while in thy domain.","Jyhad:U, VTES:U, CE:U/PTo/PV2, KMW:PAl3, KoT:U/PV3, 25th:3, FB:PV2, V5:PL6/PTo4/PV4, V5A:PBh8, NB:PTo3/PV2, NB2:PBH4, 30th:2, Promo-20250210, NB3:PL3","","L. A. Williams; Durwin Talon; Cos Koniotis",""
 "101707","Secret Horde","","Master","","","","X","","","","Master: investment.
 Put this card in play and move 2X blood from the blood bank to this card. You may use a master phase action to move 1 blood from this card to your pool. Burn this card when it has no counters.","","Sabbat:C, SW:C, CE:C/PN, Anarchs:PG, LoB:PA, Third:PB/SKB1","","Michael Astrachan",""
 "101708","Secret Library of Alexandria, The","","Master","Nosferatu","","","1","","","","Master: unique location.
@@ -4820,7 +4820,7 @@ Play when you successfully inflict damage from a hand strike. After strike resol
 [DOM][OBT] As above, and this vampire can strike: combat ends during the first round of the resulting combat if they are blocked.","Oh! I didn't realize you had come in, Marconius. You catch the city sleeping, against its nature.
 Andrea Giovanni","BL:R1, HttB:PKia, Anthology:3, SP:PoS4, POD:DTC","","Brian LeBlanc; Francesc Grimalt; Brian LeBlanc",""
 "102295","Shroud of Decay","","Action","","","Oblivion","","","","","[obl] (D) Bleed with +1 bleed. If the bleed is successful (for 1 or more), the target Methuselah discards 2 cards of their choice.
-[OBL] (D) Remove 7 cards in your prey's ash heap from the game to burn 3 of their pool.","","V5:PH6, SV5:PDeath4","","Yanis Cardin",""
+[OBL] (D) Remove 7 cards in your prey's ash heap from the game to burn 3 of their pool.","","V5:PH6, Promo-20250711, SV5:PDeath4","","Yanis Cardin",""
 "101775","Shroud of Night","","Action Modifier","","","Obtenebration","","","","","[obt] +1 stealth, not usable during a bleed action.
 [OBT] +1 stealth.","The dragon-wing of night o'erspreads the earth.
 William Shakespeare, ""Troilus and Cressida"", act V, scene 8","Sabbat:C, SW:PL, Third:C, SP:PoS4, POD:DTC","","Jason Alexander Behnke",""
@@ -5051,7 +5051,7 @@ Put this card on a vampire and choose a Discipline. This vampire gains 1 level o
 This minion gets +1 intercept. A minion can have only one vehicle.","","Jyhad:U2, VTES:U, Sabbat:U, SW:PL/PV, FN:PA, CE:PB/PN/PTr, Third:U, HttB:PSam3, FB:PTr1, V5:PTr1","","Tom Wänerstrand; Ken Meyer, Jr.; Ron Spencer",""
 "101857","Spying Mission","","Action Modifier","","","Obfuscate","","","","","[obf] +1 stealth.
 [OBF] Only usable if a bleed would be successful. Instead, the bleed burns no pool, is unsuccessful, and this card is put on this vampire. The next time this vampire is about to successfully bleed the same Methuselah, burn this card and this vampire gets +2 bleed.","I meet my shadow in the deepening shade...
-Theodore Roethke, ""In a Dark Time""","Jyhad:U, VTES:U, CE:PM5/PN3, KMW:PB2, Third:U, LotN:PS2, KoT:U/PM4, V5:PM4, V5A:PMin4, NB:PN1","","Jeff Menges; Julie Collins; Ginés Quiñonero",""
+Theodore Roethke, ""In a Dark Time""","Jyhad:U, VTES:U, CE:PM5/PN3, KMW:PB2, Third:U, LotN:PS2, KoT:U/PM4, V5:PM4, V5A:PMin4, NB:PN1, Promo-20260414","","Jeff Menges; Julie Collins; Ginés Quiñonero",""
 "101858","Squirrel Balance","","Action Modifier","","","Spiritus/Celerity","","1","","","[cel] Only usable when the action is announced. If blocked, range in the first round of the resulting combat is automatically set to long.
 [spi] Minions without flight [FLIGHT] or Spiritus [spi] get -1 intercept when attempting to block this action.
 [SPI] As [spi] above, but those minions get -2 intercept.","","LoB:C","","Alexander Dunnigan",""
@@ -5294,7 +5294,7 @@ The employer gets +1 bleed.","","Jyhad:R2, VTES:R, SW:R, CE:R2, Promo-20250620",
 [qui] Strike: 1R aggravated damage.
 [QUI] Strike: 2R aggravated damage.","","AH:C2, FN:PA4, LotN:PA3, POD:DTC","","Ron Spencer; Brad Williams",""
 "101945","Taste of Vitae","","Combat","","","","","","","","Only usable at the end of a round of combat. Not usable by a vampire being burned or going to torpor. A vampire can play only one Taste of Vitae each round.
-This vampire gains blood equal to the amount of blood lost by the opposing vampire to damage this round.","","Jyhad:U, VTES:U, SW:PB, CE:U/PB2/PN, BH:PN2, KMW:PAn2, LoB:PO2, Third:PB2, LotN:PG2, KoT:U/PB3/PT3, V5:PN4, V5A:PB4, NB:PN2, NB2:PB2, NB3:PL3/PR2/PS2, SV5:PCaine4","","Pete Venters; Brian LeBlanc",""
+This vampire gains blood equal to the amount of blood lost by the opposing vampire to damage this round.","","Jyhad:U, VTES:U, SW:PB, CE:U/PB2/PN, BH:PN2, KMW:PAn2, LoB:PO2, Third:PB2, LotN:PG2, KoT:U/PB3/PT3, V5:PN4, V5A:PB4, NB:PN2, NB2:PB2, NB3:PL3/PR2/PS2, SV5:PCaine4, Promo-20260414","","Pete Venters; Brian LeBlanc",""
 "101946","Tattoo Signal","","Action","","","","","","","Y","+1 stealth action. Requires a Seraph.
 Put this card on this acting Seraph. This ready Seraph may lock this card to unlock another Black Hand vampire. A minion may have only one Tattoo Signal.","","SoC:C","","Heather Kreiter",""
 "101947","Taunt the Caged Beast","","Action","","","Animalism","","","","","[ani] (D) Enter combat with any vampire, with an optional maneuver in that combat.
@@ -5302,7 +5302,7 @@ Put this card on this acting Seraph. This ready Seraph may lock this card to unl
 "101948","Telepathic Counter","","Reaction","","","Auspex","","","","","[aus] Reduce a bleed against you by 1.
 [AUS] Reduce a bleed against you by 2.","","Jyhad:C, VTES:C, Sabbat:C, SW:C/PV2, CE:C/PM4, Anarchs:PAB3/PAG, BH:PTo4, Third:PM4/SKM3, HttB:PSal2, NB:PTo2","","Susan Van Camp; Darryl Elliott; Joe Slucher",""
 "101949","Telepathic Misdirection","","Reaction","","","Auspex","","1","","","[aus] +1 intercept.
-[AUS] Only usable if a minion is bleeding you, after blocks are declined. Lock this reacting vampire. Change the target of the bleed to another Methuselah other than the acting minion's controller (that Methuselah can attempt to block).","","Jyhad:C, VTES:C, CE:C/PM4, BH:PM3/PTo4, Third:C/PM2/SKM1, KoT:C/PT4, SP:DoF2/LB4, FB:PM4/PTo4/PTr4, V5:PH3/PM5/PTr4, NB:PM2/PTo2/PTr4, V5C:PSal4, 30th:4, NB3:PH3, SV5:PCathari6/PDeath2","","Edward Beard, Jr.; James Stowe",""
+[AUS] Only usable if a minion is bleeding you, after blocks are declined. Lock this reacting vampire. Change the target of the bleed to another Methuselah other than the acting minion's controller (that Methuselah can attempt to block).","","Jyhad:C, VTES:C, CE:C/PM4, BH:PM3/PTo4, Third:C/PM2/SKM1, KoT:C/PT4, SP:DoF2/LB4, FB:PM4/PTo4/PTr4, V5:PH3/PM5/PTr4, NB:PM2/PTo2/PTr4, V5C:PSal4, 30th:4, Promo-20250210, NB3:PH3, SV5:PCathari6/PDeath2","","Edward Beard, Jr.; James Stowe",""
 "101950","Telepathic Tracking","","Combat","","","Auspex","","1","","","[aus] Press, only usable to continue combat. If another round of combat occurs, this vampire gets 1 optional maneuver that round.
 [AUS] Only usable if both combatants are still ready and combat would end. Instead, start a new round.","","SW:U, LoB:PO2, Third:U, SP:DoF3, NB:PTr2, NB3:PS2","","Mike Danza",""
 "101951","Telepathic Vote Counting","","Action Modifier","","","Auspex","","","","","Only usable during the polling step of a political action.
@@ -5344,7 +5344,7 @@ Put this card on a vampire. This vampire gains 1 level of Thaumaturgy [tha]. Cap
 "101966","Theft of Vitae","","Combat","","","Thaumaturgy","","","","","[tha] Strike, ranged: steal 1 blood or life (becoming blood).
 [THA] Strike, ranged: steal 2 blood or life (becoming blood).","The blood is the life!
 The blood is the life!
-Bram Stoker, ""Dracula""","Jyhad:C, VTES:C, Sabbat:C, CE:C/PTr5, BH:PTr5, KMW:PB6, Third:C/PTr6/SKTr4, KoT:C, SP:PwN3, FB:PTr6, V5:PTr10, NB:PTr5","","Ron Spencer; Michael Astrachan; Ron Spencer",""
+Bram Stoker, ""Dracula""","Jyhad:C, VTES:C, Sabbat:C, CE:C/PTr5, BH:PTr5, KMW:PB6, Third:C/PTr6/SKTr4, KoT:C, SP:PwN3, FB:PTr6, V5:PTr10, NB:PTr5, Promo-20260414","","Ron Spencer; Michael Astrachan; Ron Spencer",""
 "101967","Their Master's Voice","","Reaction","Tremere/Tremere antitribu","","","","","","","Usable by a locked vampire.
 Unlock a gargoyle creature ally or a ready slave Gargoyle you control.","","LK:4","","Gábor Németh",""
 "101968","Therbold Realty","","Master","","","","","","","","Master: unique location.
@@ -5359,7 +5359,7 @@ Put this card into play; it becomes a 1-capacity vampire. This vampire is clanle
 "101972","Thing","","Action","Gangrel","","","","","","","+1 stealth action.
 Add 2 blood to a Gangrel in your uncontrolled region.","","TU:C/B4, V5A:PG4, NB2:PG5","","Javier Santos",""
 "101973","Third Tradition: Progeny","Third Tradition: Progeny, The","Action","","","","","1","","","+1 stealth action. Requires a non-sterile prince or justicar.
-Put this card in play. It becomes a 1-capacity (non-unique) Camarilla vampire of the same clan as the acting vampire and cannot perform actions this turn. You can search your library (shuffle afterward), hand and/or ash heap for a Discipline master card and put it on this new vampire. Move up to 2 blood from the acting vampire to this new vampire.","Thou shalt only sire another with the permission of thine elder.","Jyhad:U, VTES:U, CE:U, KoT:U, 30th:1","","L. A. Williams; Julie Collins; Randy Gallegos","1"
+Put this card in play. It becomes a 1-capacity (non-unique) Camarilla vampire of the same clan as the acting vampire and cannot perform actions this turn. You can search your library (shuffle afterward), hand and/or ash heap for a Discipline master card and put it on this new vampire. Move up to 2 blood from the acting vampire to this new vampire.","Thou shalt only sire another with the permission of thine elder.","Jyhad:U, VTES:U, CE:U, KoT:U, 30th:1, Promo-20250131","","L. A. Williams; Julie Collins; Randy Gallegos","1"
 "101974","Thirst","","Event","","","","","","","","Gehenna.
 After each Methuselah's minion phase ends, each ready vampire controlled by that Methuselah with capacity less than the number of Gehenna events in play who did not hunt during that minion phase burns 1 blood.","Night after night. Rising, hunting, killing, feeding. Nothing more than ambulatory corpses without the good sense to lie down and be still.
 Felton, Tremere","Gehenna:R, EoG:1","","Randy Asplund",""
@@ -5404,7 +5404,7 @@ There is no moment left when man
 Is not subject to the constant
 Warnings of this odious Serpent.
 Charles Baudelaire, ""The Serpent's Tooth""","AH:C2, FN:PS3, POD:DTC","","Mark Tedin",""
-"101989","Toreador Grand Ball","","Master","Toreador","","","1","","","","Choose two ready Toreador you control, put this card in play, and lock one of the two. The locked Toreador does not unlock as normal. The other Toreador's non-bleed actions cannot be blocked. Minions can burn this card as a (D) action; Nosferatu get -1 stealth during that action.","","DS:U, CE:U, KoT:U, V5:PTo4, NB:PTo4, 30th:6","","Richard Kane Ferguson; Jim Di Bartolo",""
+"101989","Toreador Grand Ball","","Master","Toreador","","","1","","","","Choose two ready Toreador you control, put this card in play, and lock one of the two. The locked Toreador does not unlock as normal. The other Toreador's non-bleed actions cannot be blocked. Minions can burn this card as a (D) action; Nosferatu get -1 stealth during that action.","","DS:U, CE:U, KoT:U, V5:PTo4, NB:PTo4, 30th:6, Promo-20260414","","Richard Kane Ferguson; Jim Di Bartolo",""
 "101990","Toreador Justicar","","Political Action","","","","","","","","Title.
 Choose a ready Toreador. Successful referendum means this card is put on the chosen Toreador to represent the unique Camarilla title of Toreador Justicar. In this referendum, each ready Toreador gets +1 vote.","","Jyhad:R, VTES:R, CE:R, KoT:R, V5:PTo1","","Heather Hudson; William O'Connor",""
 "101991","Toreador's Bane","","Combat","","","Melpominee/Presence","","","","","Only usable in combat with a Toreador, Toreador antitribu, ally or younger vampire.
@@ -5613,7 +5613,7 @@ Put this card in play with 3 counters. Once each action, a Sabbat vampire you co
 William Shakespeare, ""The Merchant of Venice"", act I, scene 2","BH:C/PTo2","","Christopher Shy",""
 "102065","Underbridge Stray","","Ally","","","Animalism","","1","","","Animal with 1 life. 0 strength, 0 bleed.
 [ani] This ally can burn 1 life to give a minion you control 1 press. During an action directed at you (or a card you control), you can burn this ally if it is not blocking to unlock a ready minion you control.
-[ANI] As above, but this ally has 2 life and 1 strength.","","LotN:U, HttB:PSam, V5:PN2, NB:PN1, V5C:PTz2","","James Stowe",""
+[ANI] As above, but this ally has 2 life and 1 strength.","","LotN:U, HttB:PSam, V5:PN2, NB:PN1, V5C:PTz2, Promo-20260414","","James Stowe",""
 "102066","Underworld Hunting Ground","","Master","Assamite","","","2","","","","Unique location. Hunting ground.
 During your unlock phase, a ready vampire you control can gain 1 blood. A vampire can gain blood from only one hunting ground each turn.","","AH:C2, FN:PA, LotN:PA, POD:DTC, V5A:PBh1","","Scott Kirschner; Jeff Holt; Ginés Quiñonero",""
 "102067","Undue Influence","","Action","","","Chimerstry/Presence/Quietus","","","","","+1 stealth action. Requires an Anarch. Choose a vampire in your uncontrolled region.
@@ -5764,7 +5764,7 @@ Jack ""Hannibal137"" Harmon, Defender","NoR:R","","Katie McCaskill",""
 [REACTION] [1 CONVICTION] Only usable by a locked imbued. Unlock this imbued.","The clearest eye is still blind when shut.
 François ""Warden"" Loehr, Judge","NoR:C","","Brian LeBlanc",""
 "102121","Villein","","Master","","","","","","","","Trifle.
-Put this card on a vampire you control who has any amount of blood and move 2 to 5 blood from that vampire to your pool. Cards named /Minion Tap/ cost you +1 pool to play. Villein costs +1 pool to play on this vampire.","","KoT:U/A2/B2, HttB:PGar2/PKia2/PSal2/PSam2, SP:DoF3/PoS4, 25th:5, V5:PH3/PL3/PTo6, V5A:PBh4, NB2:PB2/PMi2, 30th:6, SV5:PCaine3/PPower3","","Vince Locke",""
+Put this card on a vampire you control who has any amount of blood and move 2 to 5 blood from that vampire to your pool. Cards named /Minion Tap/ cost you +1 pool to play. Villein costs +1 pool to play on this vampire.","","KoT:U/A2/B2, HttB:PGar2/PKia2/PSal2/PSam2, SP:DoF3/PoS4, 25th:5, V5:PH3/PL3/PTo6, V5A:PBh4, NB2:PB2/PMi2, 30th:6, Promo-20250210, SV5:PCaine3/PPower3","","Vince Locke",""
 "102122","Violation of Trust","","Action","","","","","","","","+1 stealth action.
 Burn a contract on a minion you control.","Your worst enemies are those whose faces are cheerful while their hearts are bitter.
 Caecilius Statius, ""Hypobolimæus""","AH:C2, FN:PS","","William O'Connor",""
@@ -5865,7 +5865,7 @@ During your unlock phase, a ready vampire you control can gain 1 blood. A vampir
 "102151","Wash","","Master","","","","","","","","Out-of-turn. Trifle. Do not replace until your unlock phase.
 Cancel a master card played by your predator or prey as it is played, and its cost is not paid. That Methuselah gets +1 master phase action immediately, or at the start of their next master phase if the canceled card is an out-of-turn master.","","Third:U, LotN:PS, KoT:U, SP:LB1","","Jeremy McHugh",""
 "102152","Wasserschloss Anif, Austria","","Master","Tremere","","","","","","","Unique location.
-During your master phase, a Tremere you control can move 1 blood from themselves to this card. Lock during your influence phase to move all counters on this card to a Tremere in your uncontrolled region. Any minion can burn this card as a (D) action; Malkavians get +1 stealth during that action.","","DS:U, CE:PTr, HttB:PGar, V5:PTr1","","Pete Burges & Dave Roach",""
+During your master phase, a Tremere you control can move 1 blood from themselves to this card. Lock during your influence phase to move all counters on this card to a Tremere in your uncontrolled region. Any minion can burn this card as a (D) action; Malkavians get +1 stealth during that action.","","DS:U, CE:PTr, HttB:PGar, V5:PTr1, Promo-20250210","","Pete Burges & Dave Roach",""
 "102153","Waste Management Operation","","Master","Brujah antitribu","","","1","","","","Unique location.
 During your discard phase, you can lock this location to move a card from your ash heap to the bottom of your library.","","SW:U, Third:U, POD:DTC","","Brian LeBlanc",""
 "102154","Watch Commander","","Reaction","","","","","","","","Requires a Black Hand vampire. Only usable when attempting to block a {directed} action.
@@ -5936,7 +5936,7 @@ Something is going to fall like rain,
 And it won't be flowers.
 W.H. Auden, ""The Witnesses""","Sabbat:U, SW:U, FN:PS, Third:U","","Scott Fischer",""
 "102180","Wider View","","Master","","","","1","","","","Trifle.
-Put this card in play. You can use 1 transfer to draw 1 card from your crypt and then remove a crypt card in your uncontrolled region from the game. You can use 4 transfers to burn this card and gain 2 pool.","","HttB:C/A2/PKia2, SP:PwN2, V5:PM1/PTr1/PV2, V5A:PMin1, 30th:1","","Michael Gaydos",""
+Put this card in play. You can use 1 transfer to draw 1 card from your crypt and then remove a crypt card in your uncontrolled region from the game. You can use 4 transfers to burn this card and gain 2 pool.","","HttB:C/A2/PKia2, SP:PwN2, V5:PM1/PTr1/PV2, V5A:PMin1, 30th:1, Promo-20250923","","Michael Gaydos",""
 "102181","Wildebeest, The","","Action","Ahrimane","","","","1","","","+1 stealth action.
 Put this card on the acting Ahrimane. This Ahrimane gets +1 strength and -1 stealth and gets an optional maneuver each combat. He or she cannot use equipment and cannot have retainers (any retainers on this vampire are burned). A vampire can have only one The Wildebeest.","","BL:R1, LoB:R","","Becky Cloonan",""
 "102182","Will of the Council","","Action","","","","","","","","+1 stealth action. Requires a ready primogen.
